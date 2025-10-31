@@ -1,0 +1,24 @@
+[
+  {
+    "id": "598f7073-0a77-4476-8ce3-f5370468b45e",
+    "name": "seshan",
+    "phone": "9344330889",
+    "email": "seshanjai@gmail.com",
+    "company": "tansam",
+    "invitorName": "seshuu",
+    "invitorEmail": "seshuu2122@gmail.com",
+    "purpose": "ssss",
+    "expectedTime": "4 hrs",
+    "securityMail": "security@renault.com",
+    "gadgets": [
+      "Other"
+    ],
+    "gadgetDetails": "ntg",
+    "withPeople": "no",
+    "peopleNames": "",
+    "formDate": "2025-10-31",
+    "timestamp": "2025-10-31T07:34:50.718Z",
+    "status": "pending",
+    "approvedTime": null
+  }
+]
